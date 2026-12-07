@@ -1,0 +1,26 @@
+# Raw data
+data/raw/*
+!data/raw/README.md
+
+# Processed data
+data/processed/*
+!data/processed/README.md
+
+# Generated model artifacts
+artifacts/*
+!artifacts/README.md
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example

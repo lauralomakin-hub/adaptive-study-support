@@ -1,0 +1,10 @@
+# Prettier configuration file.
+# Ensures consistent Markdown formatting across the project.
+# Documentation: https://prettier.io/docs/configuration
+
+overrides:
+  - files: "*.md"
+    options:
+      printWidth: 100
+      proseWrap: always
+      endOfLine: lf

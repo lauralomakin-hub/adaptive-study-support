@@ -1,0 +1,21 @@
+# Defines which files and directories Prettier should ignore.
+# Prevents formatting of external libraries, datasets and generated artifacts.
+
+# Virtual environment and caches
+.venv/
+.git/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+
+# Datasets
+data/raw/*
+!data/raw/README.md
+
+data/processed/*
+!data/processed/README.md
+
+# Generated artifacts
+artifacts/*
+!artifacts/README.md
