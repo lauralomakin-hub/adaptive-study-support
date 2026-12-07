@@ -18,11 +18,11 @@ jobs:
   quality-checks:
     runs-on: ubuntu-latest
 
-    # Verify compatibility with both Python versions.
+  # Verify compatibility with all supported Python versions.
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.12", "3.13"]
+        python-version: ["3.11", "3.12", "3.13"]
 
     steps:
       # Retrieve the repository code.
@@ -31,7 +31,7 @@ jobs:
 
       # Install uv and select the Python version.
       - name: Set up uv
-        uses: astral-sh/setup-uv@v10
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python-version }}
           enable-cache: true
